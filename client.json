@@ -1,0 +1,12 @@
+{
+  "client_id": "https://becosto.github.io/mcp-test-client/client.json",
+  "client_name": "Beak staging test client",
+  "redirect_uris": [
+    "http://localhost:6274/oauth/callback",
+    "http://localhost:6274/oauth/callback/debug",
+    "http://127.0.0.1:6274/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
